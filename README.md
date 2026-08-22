@@ -50,7 +50,7 @@ The game follows these steps:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/shweshd/Turtle-Racing
+git clone https://github.com/shweshd/Turtle-Racing.git
 ```
 
 ### 2. Open the project folder
